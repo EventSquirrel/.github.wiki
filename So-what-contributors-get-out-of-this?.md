@@ -1,0 +1,4 @@
+- practice working with other developers on a single code base
+- learning new technologies by doing
+- any feature you build or contribute to, you can easily can copy from this repo and put into a code sandbox / [Expo snack](https://snack.expo.dev/) to display on your portfolio
+- code review from peers at different levels
